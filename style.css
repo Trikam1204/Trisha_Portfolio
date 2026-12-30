@@ -85,6 +85,11 @@ h2{font-size:1.6rem}
   margin-bottom: .6rem;
 }
 
+#work h2{
+  font-size: 2.2rem;
+  margin-bottom: .6rem;
+}
+  
 .art-heading p {
   max-width: 42rem;
   margin: auto;
