@@ -404,6 +404,11 @@ nav a{color:#14224a}
   .frame{max-height:12rem}
 }
 
+/* keep card text below the bookmark tab */
+.card {
+  padding-top: 9rem;
+}
+
 @media (max-width:380px){
   .gallery{columns:1}
 }
